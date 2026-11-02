@@ -1,98 +1,99 @@
 # Kanakku
 
-Kanakku is a financial awareness platform designed for students.
+**Kanakku** is a student-focused personal finance concept aimed at helping users understand spending, build better money habits and make informed day-to-day financial decisions.
 
-Unlike traditional expense trackers, Kanakku automatically analyzes transaction SMS messages, categorizes expenses, identifies spending patterns, and provides actionable insights to help users make better financial decisions.
+The project explores a finance-awareness experience that can combine transaction understanding, categorisation, budgets and spending insights across mobile and web interfaces.
 
-## Vision
+<blockquote>
+Project status: planning / early-stage concept. The feature list below describes the intended product direction, not a claim that every feature is already implemented.
+</blockquote>
 
-Help students understand where their money goes and prevent unnecessary spending through automated financial awareness.
+## The problem
 
-## Problem
+Students often receive a limited monthly allowance, scholarship or stipend but have little visibility into where their money goes. Small daily purchases can add up, and manual expense tracking is easy to forget.
 
-Students often:
+## Product direction
 
-- Receive money from parents or scholarships.
-- Spend money without tracking it.
-- Run out of money unexpectedly.
-- Lack awareness of spending habits.
+Kanakku aims to help users:
 
-## Solution
+- Understand income and expenses in one place.
+- Organise transactions into useful categories.
+- Review spending patterns over time.
+- Set budgets and monitor progress.
+- Receive practical, understandable financial insights.
 
-Kanakku automatically:
+## Planned capabilities
 
-- Reads transaction SMS messages.
-- Extracts financial transactions.
-- Categorizes expenses.
-- Generates insights.
-- Alerts users about spending patterns.
+### Core experience
 
-## Features
+- Transaction capture and review.
+- Expense categorisation.
+- Monthly dashboard and summaries.
+- Budget tracking.
+- Spending-pattern insights and notifications.
 
-### MVP
+### Longer-term ideas
 
-- SMS Transaction Parsing
-- Automatic Categorization
-- Dashboard
-- Spending Insights
-- Budget Tracking
-- Notifications
+- Optional multi-device sync.
+- AI-assisted explanations of spending patterns.
+- Personal finance coaching and reminders.
+- Shared contracts and types across client applications.
 
-### Future
+These capabilities should be released incrementally with clear user consent and transparent handling of financial data.
 
-- Cloud Sync
-- Multi-device Support
-- AI Insights
-- Financial Coach
+## Proposed technology direction
 
-## Tech Stack
+| Layer | Planned technology |
+| --- | --- |
+| Mobile | Flutter |
+| Web | Next.js |
+| API | NestJS |
+| Database | MongoDB |
+| Infrastructure | Docker, Nginx |
+| Shared code | TypeScript contracts and shared packages |
 
-### Mobile
+The final implementation may evolve as the architecture is validated.
 
-- Flutter
+## Intended monorepo layout
 
-### Web
+```text
+kanakku/
+├── apps/
+│   ├── mobile/
+│   └── web/
+├── services/
+│   └── api/
+├── packages/
+│   ├── shared-types/
+│   ├── constants/
+│   └── api-contracts/
+├── docs/
+└── infrastructure/
+```
 
-- Next.js
+Directories may be added as the implementation progresses.
 
-### Backend
+## Development status
 
-- NestJS
+This repository is currently a product and architecture starting point. Setup commands will be added when the application workspaces and package scripts are in place.
 
-### Database
+## Principles
 
-- MongoDB
+- Privacy and user consent for any financial data access.
+- Never request UPI PINs, OTPs, passwords or banking credentials.
+- Keep imported transaction data reviewable and correctable.
+- Clearly distinguish estimates and automated suggestions from verified financial records.
+- Design for reliable offline use before depending on network connectivity.
 
-### Infrastructure
+## Roadmap
 
-- Docker
-- Nginx
+1. Finalise product scope and user journeys.
+2. Establish monorepo tooling and shared contracts.
+3. Implement the transaction model and secure API.
+4. Build the mobile and web foundations.
+5. Add categorisation, budgets and reporting.
+6. Test sync, duplicate handling and data recovery.
 
-## Repository Structure
+## License
 
-apps/
-├── mobile/
-└── web/
-
-services/
-└── api/
-
-packages/
-├── shared-types/
-├── constants/
-└── api-contracts/
-
-docs/
-
-infrastructure/
-
-## Team
-
-- Mobile Developer
-- Backend Developer
-- Web Developer
-- DevOps / Product Architect
-
-## Status
-
-Planning Phase
+No license is currently specified. All rights reserved unless a license is added to this repository.
